@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **Deprecated and archived predecessor.** Active development, current releases and installation instructions have moved to [autonomousrover/vehicle-research-plugins](https://github.com/autonomousrover/vehicle-research-plugins).
+>
+> This repository preserves the original history, releases, issues and pull requests. Use the [AutonomousRover marketplace](https://github.com/autonomousrover/vehicle-research-plugins) and its [latest release](https://github.com/autonomousrover/vehicle-research-plugins/releases/latest) for new installations and updates.
+
+---
+
 # Vehicle Research Plugins
 
 A small Codex plugin marketplace for the autonomous vehicle project. Release
